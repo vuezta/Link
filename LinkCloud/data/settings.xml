@@ -1,0 +1,12 @@
+<?xml version="1.1" ?>
+<settings>
+    <global>
+        <AuthKey>eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI5MDQ0NTg5MDMxNDY4Njg4MDciLCJpYXQiOjE3NDY4MjEyNTl9.ec_MrdToKHwQ6u2i86YL35cjqJOvP2fwNhigWib1SuI</AuthKey>
+        <AutoConnect>true</AutoConnect>
+        <AutoReconnect>true</AutoReconnect>
+        <HostAddress>linkcloud.soldercode.dev</HostAddress>
+        <HostPort>5050</HostPort>
+        <ProcessShouts>false</ProcessShouts>
+        <TCPTimeout>2</TCPTimeout>
+    </global>
+</settings>
